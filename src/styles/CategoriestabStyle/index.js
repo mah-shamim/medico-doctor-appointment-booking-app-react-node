@@ -1,0 +1,1 @@
+export {default as CategoriestabStyle} from './CategoriestabStyle';
